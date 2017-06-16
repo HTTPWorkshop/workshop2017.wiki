@@ -6,9 +6,13 @@ In the past, we felt it was important to establish the Workshop as independent o
 
 This time, we had 35 participants, with good representation from browser vendors, server and intermediary implementers, CDNs, and operators of large Web sites. We also had a good spread of Open Source and proprietary implementations, and while many participants had been to a Workshop before, there were about ten new faces.
 
+## Topics Covered
+
+As before, our conversations ranged over experiences with HTTP as deployed, current standards work and possible future developments. The [presentations](https://github.com/HTTPWorkshop/workshop2017/tree/master/talks) are available.
+
 ## Feedback
 
-
+TBD
 
 ## Acknowledgements
 
