@@ -14,7 +14,19 @@ The [presentations](https://github.com/HTTPWorkshop/workshop2017/tree/master/tal
 
 ## Feedback
 
-TBD
+We had fifteen attendees respond to a feedback survey. The results were again quite positive; asked to rate "Attending the Workshop was useful" on a scale of 1-5, all responses were 4 or 5.
+
+Comments about the best thing about the workshop included:
+
+> The discussions, both formal and informal. It's a great forum to talk about http-related issues that we normally don't have a non-standards-body way of talking about.
+
+> Getting an opportunity to learn from other implementers and large scale deployments.
+
+> People (experts) from different backgrounds and with different perspectives, and a very open environment.
+
+> I left with several concrete impactful todos.
+
+Asked what could be improved about the Workshop, attendees again asked for more diversity and tweaks to the structure of the event.
 
 ## Acknowledgements
 
