@@ -4,7 +4,7 @@ This Workshop was different from previous ones, in that it was only two days lon
 
 In the past, we felt it was important to establish the Workshop as independent of any big vendor or other influence, but feedback we got within the community indicated that we could safely use a sponsor's facilities, rather than go through the considerable work of arranging a space in a hotel. This also allowed us to avoid charging a registration fee, as we have previously.
 
-This time, we had 35 participants, with good representation from browser vendors, server and intermediary implementers, CDNs, and operators of large Web sites. We also had a good spread of Open Source and proprietary implementations, and while many participants had been to a Workshop before, there were about ten new faces.
+This time, we had 35 participants, with good representation from clients, browser vendors, server and intermediary implementers, CDNs, and operators of large Web sites. We also had a good spread of Open Source and proprietary implementations, and while many participants had been to a Workshop before, there were about ten new faces.
 
 ## Topics Covered
 
