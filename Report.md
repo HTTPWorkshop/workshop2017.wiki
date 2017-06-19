@@ -8,7 +8,9 @@ This time, we had 35 participants, with good representation from browser vendors
 
 ## Topics Covered
 
-As before, our conversations ranged over experiences with HTTP as deployed, current standards work and possible future developments. The [presentations](https://github.com/HTTPWorkshop/workshop2017/tree/master/talks) are available.
+As before, our conversations ranged over experiences with HTTP as deployed, current standards work and possible future developments. 
+
+The [presentations](https://github.com/HTTPWorkshop/workshop2017/tree/master/talks) are available, and you can read Daniel Stenberg's summary blog entries for the [first day](https://daniel.haxx.se/blog/2017/06/12/http-workshop-london-edition-first-day/) and [second day](https://daniel.haxx.se/blog/2017/06/13/http-workshop-s03e02/) of the workshop.
 
 ## Feedback
 
